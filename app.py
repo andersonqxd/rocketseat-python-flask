@@ -1,13 +1,20 @@
-#importando o Flask
 from flask import Flask
+from config.database import db
+from routes.product_routes import product_bp
 
 app = Flask(__name__)
+app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///ecommerce.db"
+db.init_app(app)
 
-# Definindo a rota raiz (initial page)
+with app.app_context():
+    db.create_all()
 
-@app.route('/')
+@app.route("/")
 def home():
-    return "Hello, Flask!"
+    return "Hello, Flask MVC!"
 
-if __name__ == '__main__':
+# Registrando o Blueprint (rotas)
+app.register_blueprint(product_bp)
+
+if __name__ == "__main__":
     app.run(debug=True)
