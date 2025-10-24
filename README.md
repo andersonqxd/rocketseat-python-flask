@@ -43,7 +43,7 @@ ecommerce/
 
 ### 1️⃣ Clonar o repositório
 ```bash
-git clone https://github.com/andersonqxd/rocketseat-python-flask
+git clone https://github.com/andersonqxd/ecommerce-flask
 cd ecommerce-flask
 ```
 
@@ -120,7 +120,7 @@ app.run(debug=True)
 
 ## 👨‍💻 Autor
 
-**Anderson "Wesker"**  
+**Anderson França**  
 Estudante de TI e entusiasta de back-end.  
 💬 *“Aprender é iterar até o bug virar feature.”*  
 

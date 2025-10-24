@@ -1,2 +1,28 @@
+# 🧠 Arquivos e pastas que não devem ir pro Git
+
 # Ambiente virtual
 .venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Configs do VS Code
+.vscode/
+
+# Banco local
+*.db
+instance/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Cache de dependências
+*.egg-info/
+dist/
+build/
